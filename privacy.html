@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Bonbon Blast — Privacy Policy</h1>
-<p><em>Effective 20 November 2026 · applies to Bonbon Blast 1.0.0 and later on iPhone, iPad and Android</em></p>
+<p><em>Effective 6 December 2026 · applies to Bonbon Blast 1.1.0 and later on iPhone, iPad and Android. For earlier versions, see <a href="#earlier-versions">Earlier versions</a> below.</em></p>
 
 <p>Bonbon Blast is made and published by <strong>Abdulla Alhashmi</strong>, an individual developer based in the United Arab
 Emirates ("we", "us"). We are responsible for the personal information described here. Contact:
@@ -22,73 +22,133 @@ Emirates ("we", "us"). We are responsible for the personal information described
 
 <h2>Summary</h2>
 <ul>
-  <li>Bonbon Blast is free to play. It shows ads, and it sells optional coin packs and a one-time <strong>Remove Ads</strong> purchase.</li>
-  <li>You never need an account. Sign in with Apple (iPhone) and Google Play Games (Android) are optional and offered only to players aged 13 or older.</li>
-  <li>We do <strong>not</strong> track you across other companies' apps or websites, we do not show personalised ads, and we do not sell or share your personal information.</li>
-  <li>The game asks your age once. Players under 13 only get ads suitable for children, and are never offered a sign-in.</li>
-  <li>You can delete everything with <strong>Settings &rarr; Delete Account</strong>.</li>
+  <li>Bonbon Blast is free to play. It shows ads between levels, and it sells optional coin packs, characters to play as, and a one-time <strong>Remove Ads</strong> purchase. Battle is free: there is no entry fee and nothing is bet.</li>
+  <li>You never need to sign in. To play Battle online, the game makes a game profile: a nickname and character you pick from our lists, your rank and wins. It is not linked to your name or email. Sign in with Apple (iPhone) and Google Play Games (Android) are optional.</li>
+  <li>On iPhone and iPad, players 13 or older outside the European Economic Area, the United Kingdom and Switzerland, who gave their date of birth in version 1.1.0 or later, may be asked once whether the game may track them (Apple's tracking question). We do <strong>not</strong> sell your personal information. We use AppsFlyer to learn which of our own ads bring players to the game (see <a href="#appsflyer">Measuring our own ads</a>).</li>
+  <li>Bonbon Blast is for players aged 13 and older and is not directed at children under 13. The game asks each new player's date of birth once (a player who gave their age in version 1.0.0 or 1.0.1 is not asked again) and keeps only an age group, never the date (see <a href="#age-question">The age question</a> and <a href="#children">Children</a>).</li>
+  <li><strong>Settings &rarr; Delete Account</strong> deletes your progress and your support record, and your Battle profile. A few things are kept for a while (see <a href="#delete-data">Delete your account and data</a>), and data our partners hold needs a request.</li>
 </ul>
 
 <h2>What the app keeps on your device</h2>
 <ul>
   <li>Your progress: levels, stars, scores, coins, boosters, Time Rush stages, daily-reward and win-streak state.</li>
   <li>Your settings: music, sound effects, vibration, language and the usage-data switch.</li>
-  <li>The age you entered, whether you have Remove Ads, and when you accepted these terms (and which version).</li>
+  <li>Your age group (under 13, 13-15, 16-17, or 18 or older; never your date of birth) and the month it next changes; whether you have Remove Ads, and when you accepted these terms (and which version).</li>
   <li>A random player ID (below), and, if you sign in, the identifier Apple or Google created for this app and the name you chose to share.</li>
+  <li>From version 1.1.0, if you play Battle online: your Battle ID and its secret key (see <a href="#battle">Battle</a>), your nickname, character and flag choices, your last known rank, wins and best score, the characters you bought with coins and the record of each of those purchases, and the battles whose coins were already added.</li>
+  <li>If AppsFlyer runs for you, its software also keeps its own data on the device, such as a random ID it makes for the install (see <a href="#appsflyer">Measuring our own ads</a>).</li>
 </ul>
-<p>This stays in the app's private storage on your device.</p>
+<p>This stays in the app's private storage on your device. On iPhone, your Battle ID and its secret key are kept in this
+iPhone's Keychain only, not in iCloud. On Android, your device backup, if it is on, can copy the game's storage to your Google
+account and restore it, except AppsFlyer's data.</p>
 
-<h2>The age question</h2>
-<p>When you first open the game it asks how old you are. Your age stays on your device. The only thing that leaves it is a
-yes/no signal to our ad partner saying whether ads must be suitable for a child under 13. Your age itself is never sent.</p>
+<h2 id="age-question">The age question</h2>
+<p>From version 1.1.0, when you first open the game it asks your date of birth (if you gave your age in version 1.0.0 or
+1.0.1, you are not asked again; see <a href="#earlier-versions">Earlier versions</a>). The game works out your age group on your
+device and then forgets the date. The group stays in the game's storage on your device, which Android's device backup can copy
+to your Google account and restore; on iPhone, a group under 13 is also kept in that iPhone's Keychain. Only one thing about your
+age ever leaves your device: that you are 13 or older. It goes on your online game profile, and to our ad partner, which is told
+you are not a child when the ad service starts. <a href="#earlier-versions">Earlier versions</a> are described below.</p>
 
 <h2>Advertising</h2>
-<p>Ads are arranged by <strong>Unity LevelPlay</strong> and served by two ad networks that both belong to Unity Technologies:
-<strong>ironSource Ads</strong> and, from version 1.0.1, <strong>Unity Ads</strong>. Ads appear between levels,
-and you can choose to watch a video in the shop for free coins. The Remove Ads purchase stops the between-level ads; the
-free-coin videos stay available because they are always your choice.</p>
+<p>Ads are arranged by <strong>Unity LevelPlay</strong> and served by <strong>ironSource Ads</strong> and
+<strong>Unity Ads</strong>, which belong to Unity Technologies. Ads appear between levels, and you can choose to watch a video in
+the shop for free coins. Battle shows no ads. The Remove Ads purchase stops the between-level ads; the free-coin videos stay
+available because they are always your choice.</p>
 <p>To show an ad, measure that it was seen, limit how often you see the same ad and prevent fraud, the ad service receives:</p>
 <ul>
   <li>device information such as model, operating system, language and screen size;</li>
   <li>your IP address, which it uses to work out your approximate country;</li>
-  <li>a device identifier: on iPhone the identifier for vendor (unique to this developer's apps), on Android the advertising ID;</li>
+  <li>a device identifier: on iPhone the identifier for vendor (unique to this developer's apps) and, only if you allow tracking, the advertising identifier (IDFA); on Android the advertising ID;</li>
   <li>ad activity: which ads were requested, shown, finished or tapped;</li>
   <li>how the game is being used and how it performs (for example session length, whether a purchase was made, loading
       times), which the ad networks use to measure and value ads and to detect fraud. It never includes your name, email,
       payment details or age.</li>
 </ul>
-<p><strong>No tracking and no personalised ads.</strong> The app never shows Apple's "Allow tracking" prompt, so the iPhone
-advertising identifier (IDFA) is never available to it. For every player, everywhere, we tell the ad service that consent to
-personalised advertising has <strong>not</strong> been given and that personal information must <strong>not</strong> be sold or
-shared, so you only get contextual (non-personalised) ads. For players under 13 the ad request is also marked as directed to a
-child, which limits it to ads that comply with children's privacy laws (COPPA). Agreeing to our Terms does not change any of
-this. On Android you can also reset or delete your advertising ID in Settings &rarr; Privacy &rarr; Ads.</p>
+<p><strong>Apple's tracking question.</strong> From version 1.1.0, on iPhone and iPad, the game may ask Apple's "Allow tracking"
+question once, after the date-of-birth question. Only players 13 or older outside the European Economic Area, the United Kingdom
+and Switzerland, who gave their date of birth in version 1.1.0 or later, are asked, as the last step before AppsFlyer starts for
+them (see <a href="#appsflyer">Measuring our own ads</a>). If you allow tracking, the ad service
+and, where it runs (see <a href="#appsflyer">Measuring our own ads</a>), AppsFlyer can use the advertising identifier (IDFA) to
+show and measure ads. If you choose Ask App Not to Track, they cannot. You can change this at any time in Settings &rarr; Privacy
+&amp; Security &rarr; Tracking. For every player, everywhere, we still tell the ad service that consent to personalised advertising
+has <strong>not</strong> been given and that personal information must <strong>not</strong> be sold or shared. From version 1.1.0,
+players under 13 see no ads: the ad service is never started for them. <a href="#earlier-versions">Earlier versions</a> are
+described below. Agreeing to our Terms does not change any of this. On Android you can also reset or delete your advertising ID
+in Settings &rarr; Privacy &rarr; Ads.</p>
 <p>Unity's handling of this data is described in the
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
 
+<h2 id="appsflyer">Measuring our own ads (AppsFlyer)</h2>
+<p>We advertise Bonbon Blast in other apps and on websites, for example on Facebook and Instagram (Meta). From version 1.1.0,
+the game includes the software of <strong>AppsFlyer</strong>. For players 13 or older outside the European Economic Area, the
+United Kingdom and Switzerland, it tells us which of those ads bring players to the game: how many installs each ad brought, how
+many of those players open the game again, and how many finish the first 4 levels, the first world and a first online Battle. We
+use this only to decide where to advertise. It has nothing to do with the ads you see in the game.</p>
+<ul>
+  <li><strong>Who it runs for:</strong> only players who told the game, on the date-of-birth question of version 1.1.0 or later,
+      that they are 13 or older, and only outside the European Economic Area, the United Kingdom and Switzerland (see
+      <a href="#support-service">Player ID and our support service</a>). It starts only after you have agreed to the new Terms
+      and Privacy Policy and answered the date-of-birth question, and on iPhone and iPad after Apple's tracking question. It never
+      starts for a player under 13, before the date-of-birth question is answered, or for an age given on the age question of an
+      earlier version. Delete Account stops it on that device until the game is set up again, with a new date of birth, by a
+      player 13 or older. It does not run in our development builds, or on the test phones
+      Google Play uses to check a new version before it is released.</li>
+  <li><strong>What the AppsFlyer software sends to AppsFlyer:</strong> a device identifier: on iPhone and iPad, the identifier
+      for vendor (IDFV) and, only if you allow tracking, the advertising identifier (IDFA); on Android, the advertising ID, unless
+      you deleted it; a random ID the AppsFlyer software makes for the install; when the game was installed and each time it is
+      opened, with the app version; on Android, what Google Play reports about where the install came from (the install
+      referrer); device information, such as the model, operating system and language; your IP address, from which AppsFlyer
+      works out roughly where you are; and whether you finished the first 4 levels, the first world and your first online Battle
+      (each is sent once).</li>
+  <li><strong>What it never gets:</strong> your name, e-mail, player ID, support code, Battle ID, nickname, age or age group,
+      scores, coins or purchases. The game gets nothing back from AppsFlyer, and our servers never receive AppsFlyer's data.</li>
+  <li><strong>Who else it tells:</strong> to find which ad brought an install, AppsFlyer may send the install to Meta (Facebook
+      and Instagram), which shows our ads, with the advertising identifier where Apple's and Google's settings allow it. Meta can
+      then say whether its ad brought it. Meta uses this under its own privacy policy.</li>
+  <li>We do not link AppsFlyer's data to your player ID, support record or Battle profile.</li>
+  <li><strong>Its privacy policy:</strong>
+      <a href="https://www.appsflyer.com/legal/services-privacy-policy/">www.appsflyer.com/legal/services-privacy-policy</a>.</li>
+  <li><strong>How long it is kept:</strong> AppsFlyer keeps what it receives for up to 24 months. Delete Account stops AppsFlyer
+      on your device until the game is set up again by a player 13 or older, but does not reach what AppsFlyer already
+      received.</li>
+  <li><strong>Seeing or deleting it:</strong> e-mail <a href="mailto:youtubeabdulla@gmail.com">youtubeabdulla@gmail.com</a> and
+      we will ask AppsFlyer to show you, or delete, the data it holds for your device. AppsFlyer finds it by an identifier: on
+      Android, include your advertising ID (Settings &rarr; Privacy &rarr; Ads, or Settings &rarr; Google &rarr; Ads). On iPhone
+      and iPad this identifier is not shown to you, so a request may find nothing.</li>
+  <li><strong>Your choices:</strong> on iPhone and iPad, choose Ask App Not to Track (or turn tracking off later in Settings
+      &rarr; Privacy &amp; Security &rarr; Tracking), and AppsFlyer does not get the advertising identifier. On Android, delete
+      your advertising ID in your phone's settings, and AppsFlyer does not get it.</li>
+  <li><strong>Apple's anonymous ad reports:</strong> on iPhone and iPad, when you install the game from an ad, Apple itself may
+      later send AppsFlyer an anonymous copy of its report that the ad led to an install. Apple does this for any install that
+      came from an ad, whatever your age or where you are, and even when the AppsFlyer software does not run for you. The copy
+      carries no identifier for you or your device. Only a later version of the game without this setting stops these
+      copies.</li>
+</ul>
+
 <h2>Purchases</h2>
-<p>Coin packs and Remove Ads are bought through the App Store or Google Play. Apple or Google takes the payment; we never see
-your card, bank or billing details. The app only receives a confirmation that the purchase went through, which it uses to add
-your coins or turn ads off. Our analytics and ad partners (Unity) may record that a purchase was made and which item,
-never your payment details. <strong>Restore Purchases</strong> in the shop asks the store to re-apply Remove Ads on a new
-device. If you write to us about a purchase, we keep the order number you give us with the record described below, so we can
-help you once and not twice. See <a href="https://www.apple.com/legal/privacy/">Apple's</a> and
+<p>Coin packs, characters, and Remove Ads are bought through the App Store or Google Play. Apple or Google takes the payment; we
+never see your card, bank or billing details. The app only receives a confirmation that the purchase went through, which it uses
+to add your coins, turn ads off or give you a character. When you buy a character, the game sends the store's signed
+confirmation to our Battle server. The server checks it with Apple or Google, then records the character on your Battle profile
+with the store's transaction number, the product, the platform and whether it was refunded, so you can restore it. If Apple or
+Google refunds the purchase, the character is removed. Our ad partners (Unity) may record that a purchase was made and which
+item, never your payment details. AppsFlyer is never told about purchases. <strong>Restore Purchases</strong> in the shop asks the
+store to re-apply Remove Ads and the characters you bought on a new device. If you write to us about a purchase, we keep the order
+number you give us with the record described below, so we can help you once and not twice. See
+<a href="https://www.apple.com/legal/privacy/">Apple's</a> and
 <a href="https://policies.google.com/privacy">Google's</a> privacy policies for what they keep about your purchases.</p>
 
 <h2>Usage statistics</h2>
-<p>The game includes <strong>Unity Analytics</strong> to learn which levels are too hard and where players stop. When it is
-active it sends gameplay events (app opened, level started, won or failed, booster used, shop item bought) with a random
-identifier created for this install, plus basic device information. It does not include your name, email, Apple ID or player
-ID. You can switch it off in <strong>Settings &rarr; Share Usage Data</strong>, which stops collection and asks Unity to delete
-what was already gathered. Unity keeps analytics data under the
-<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</p>
+<p>From version 1.1.0, the game itself sends no usage statistics. Our ad partners collect usage data for ads, as described in
+Advertising.</p>
 
-<h2>Your player ID and our support service</h2>
+<h2 id="support-service">Your player ID and our support service</h2>
 <p>On first launch the game makes a random <strong>player ID</strong>. Settings shows a short code made from it
 ("BB-XXXX-XXXX"; tap it to copy). It contains nothing about you. On iPhone it is kept in the device Keychain and your own
 iCloud so it survives reinstalling or moving to a new iPhone; on Android it is kept on the device.</p>
-<p>After you accept the terms and answer the age question, the game checks with our own support service whether we have sent
-you anything, such as coins you bought and lost. To do that it sends the player ID, the platform (iPhone or Android) and the
+<p>After you accept the terms, and only if you are 13 or older, the game checks with our own support service whether we have
+sent you anything, such as coins you bought and lost. To do that it sends the player ID, the platform (iPhone or Android) and the
 app version. The service keeps:</p>
 <ul>
   <li>a one-way scrambled form (a SHA-256 hash) of the player ID, which cannot be turned back into the ID;</li>
@@ -103,11 +163,14 @@ app version. The service keeps:</p>
 <p>Like any internet service, it sees the IP address each request comes from. It keeps it only in memory, for about an hour, to
 stop abuse (too many requests from one address); it is never written to its database or its log. Its log records only the time,
 the kind of request and whether it worked. The service does not receive your name, age, location, contacts, or any advertising
-or device identifier, and it sells or shares nothing for advertising or analytics. It is run by us and hosted by
+or device identifier, and it sells or shares nothing for advertising or analytics. Its reply also tells the game whether you are
+in the European Economic Area, the United Kingdom or Switzerland, which it works out from the IP address of that request and does
+not store. Our Battle server is a separate service (see <a href="#battle">Battle</a>). Our support service is run by us and hosted by
 <a href="https://fly.io/legal/privacy-policy">Fly.io</a> on an encrypted disk in Singapore. An encrypted copy of each daily
 backup is also stored with <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> (Cloudflare, Inc.). It is encrypted
-on our server before it is uploaded, with a key only we hold, so Cloudflare cannot read it. This happens for every player,
-including children, because it is how we fix a lost purchase; it is not used for ads, analytics or tracking.</p>
+on our server before it is uploaded, with a key only we hold, so Cloudflare cannot read it. From version 1.1.0, this happens for
+every player aged 13 or older, because it is how we fix a lost purchase. For a player under 13 nothing is sent, except a request
+to delete an earlier record (see <a href="#children">Children</a>). It is not used for ads, analytics or tracking.</p>
 <p><strong>Who can see it.</strong> Only the people we authorise to give support. Each signs in with their own account, and what
 they do is recorded under their name; we also keep one emergency key, whose use is recorded too. If you write to us, they can
 look for your record by the e-mail address you wrote from. This service keeps addresses only in scrambled form, so this finds only
@@ -118,14 +181,87 @@ old ones, but deleting your account does not reach a copy already downloaded unt
 in the service is kept permanently; after you delete your account it holds only the names and times of events, on an empty record
 that no longer points to you.</p>
 
-<h2>Google Play Games (Android, optional, 13+)</h2>
-<p>On Android, after the age question and only for players 13 or older, the game offers to sign in with Google Play Games.
+<h2 id="battle">Battle (online play)</h2>
+<p>From version 1.1.0, players 13 or older can play Battle online: Quick Battles with other players, and rooms with friends.
+Practice, against the computer, runs on your device and sends nothing to our Battle server.</p>
+<p><strong>Your Battle profile.</strong> The first time you go online, the game makes a Battle ID (10 characters, which is also
+your friend code) and a secret key, and our Battle server makes your profile. It holds: your Battle ID; the secret key in
+scrambled form; your nickname, made from our word lists (nobody types a name); your character; your flag, if you choose to show
+one (it is off until you turn it on); the fact that you are 13 or older; which version of our terms you accepted; your rank and
+rank points, wins, battles, best score and last 3 results; when the profile was made and when you last connected; the characters
+you own and the one you use, with the store's transaction number and the platform (Apple or Google) for each one bought from the
+store, and the coin price of each one bought with coins; how many battles can still earn coins today; your friends and friend
+requests, with when each was made and whether it came from a battle or a friend code; and the players you blocked, with when.
+Invites to a room are kept only in memory, for 10 minutes. It is not linked to your name, e-mail, player ID or support record. The game
+never sends your player ID to the Battle server.</p>
+<p><strong>What other players see.</strong> In a battle: your nickname, character, rank and flag (if you show one), your live
+score, the attacks you send, and the stickers and phrases you choose. Your friends also see your wins and whether you are online
+or in a battle. A player who sends you a friend request, or to whom you send one, also sees your nickname, character, rank and
+wins. Anyone who has your friend code can send you a request. Your friend code is seen by the people you show it to, and your friends' games receive it.</p>
+<p><strong>Your moves.</strong> Each move goes to our server, which replays it to check the score. The moves of a battle are kept
+only in memory, until 10 minutes after the battle ends. If the server's check and your device disagree, the server keeps that
+battle's board number and moves, with no ID or name, for 14 days, so we can fix the bug.</p>
+<p><strong>Stickers and phrases</strong> are passed on live to the other players in the battle and are not stored. There is no
+typed chat, and friends cannot send each other messages, only invites to a room.</p>
+<p><strong>Coins earned.</strong> The server works out the coins each battle earns and records which battles paid you coins today,
+and how many. In rooms with friends it also counts, for that day only, how many paying battles each pair of profiles played
+together. To limit them, it also counts how many friend requests, reports and character buys with coins you made today. These
+daily records are deleted within an hour after the UTC day ends; your profile keeps only the number of paying battles on the
+last day you earned coins.</p>
+<p><strong>Your connection.</strong> Like any internet service, our host, Fly.io, receives your IP address with each connection.
+Our Battle server does not use or store it.</p>
+<p><strong>Where it runs.</strong> The Battle server is run by us and hosted by
+<a href="https://fly.io/legal/privacy-policy">Fly.io</a> on an encrypted disk in Singapore. Our host keeps copies of that disk for a short time, to recover from a failure.</p>
+<p><strong>Totals.</strong> The server keeps daily totals about battles, such as how many were played, how long players waited
+and wins per level, with no ID or name.</p>
+<p><strong>Deleting it.</strong> Settings &rarr; Delete Account deletes your Battle profile: your nickname, character, flag, rank,
+results, friends, invites, the blocks you made, and the characters recorded on it. Characters you bought from the store come back
+with Restore Purchases. Reports other players made about you are kept for 90 days (longer if we put one on hold; see
+<a href="#reporting">Reporting and blocking</a>). Blocks other players made of you stay on their profiles until they unblock you
+or their profile is deleted. Copies of the server's disk can hold a deleted profile for a short time, until they age out. Profiles not used online
+for 12 months are deleted.</p>
+
+<h2 id="computer-players">Computer players in Quick Battles</h2>
+<p>When few players are online, some players in a Quick Battle may be computer players instead of a long wait. Battles with
+friends never use computer players. Quick Battles with computer players count for rank like any Quick Battle.</p>
+<ul>
+  <li><strong>When:</strong> only in a Quick Battle, after a short wait (about 10 seconds) with too few other players looking.
+      Real players are always matched first.</li>
+  <li><strong>Their name and look:</strong> our server picks a nickname from the same word lists players use, and a character
+      and flag from fixed lists, for that one battle. They are not anyone's profile, and they are not stored, except in a report
+      you make about one.</li>
+  <li><strong>How they play:</strong> our server plays their moves, on the same board and by the same rules as you. They are not
+      labelled in the battle.</li>
+  <li><strong>What the game sends for them:</strong> when you look for a Quick Battle, the game also sends the names of the last
+      20 computer players you met (kept on your device). The server uses them only to set up the battle, so you don't meet the
+      same one again soon, and does not store them.</li>
+  <li><strong>Their strength</strong> follows the ranks and last 3 results of the real players in the battle, which our server
+      already holds with their profiles. It never depends on what you buy or on the ads you watch.</li>
+  <li><strong>No profile:</strong> a computer player has no Battle ID, so it can't be added as a friend, and it sends only preset
+      stickers. A report about one reaches us as feedback about the game and is never held against any person. Blocking one
+      stores nothing.</li>
+</ul>
+
+<h2 id="reporting">Reporting and blocking</h2>
+<p>You can report or block another player from the result screen after a battle, and from your friends list.</p>
+<p>A report stores your Battle ID, the reported player's Battle ID (our server finds it from the battle and seat), the reason you
+picked from our list, the battle and the time, so we can review it.</p>
+<p>Blocking stores the pair of Battle IDs and when you blocked. You are not put in the same Quick Battle with that player again,
+and their stickers and phrases are hidden from you.</p>
+<p>If 3 different players report someone within 24 hours, that player's stickers and phrases are paused for 24 hours. We may also
+ban a Battle profile that breaks our Terms, for a time we set; the ban is kept with the profile until it ends. A report we are
+reviewing may be put on hold.</p>
+<p>Reports are kept for 90 days. A report we put on hold is kept longer, but after 90 days without the Battle ID of the player who
+made it. If you delete your account, your Battle ID is removed from the reports you made.</p>
+
+<h2>Google Play Games (Android, optional)</h2>
+<p>On Android, after the date-of-birth question, the game offers to sign in with Google Play Games.
 If you do, Google gives the game your <strong>Play Games player ID</strong> for this game and your <strong>Play Games display
 name</strong>. The game keeps them on your device and shows your name in Settings. The player ID is also sent to our support
 service, scrambled, as described above; your display name is not sent. Google's
 <a href="https://policies.google.com/privacy">privacy policy</a> covers your Play Games profile.</p>
 
-<h2>Sign in with Apple (iPhone, optional, 13+)</h2>
+<h2>Sign in with Apple (iPhone, optional)</h2>
 <p>If you choose to sign in, Apple gives the app a <strong>user identifier</strong> made for this app only, and, on the first
 sign-in and only if you allow it, your <strong>name</strong> and <strong>email address</strong> (Apple lets you share a private relay
 address instead). We use the identifier to keep your progress with you. The identifier and the email address are sent to our
@@ -134,47 +270,64 @@ support service scrambled, as described above; your name stays on your device. S
 
 <h2>iCloud (iPhone)</h2>
 <p>If you are signed into iCloud, your levels, stars, boosters, coins, Time Rush progress, Remove Ads given by support, and the
-list of support gifts already given to you are kept in your own private iCloud storage, so they follow you to a new iPhone and
-come back after a reinstall. It lives in <em>your</em> iCloud account under Apple's privacy policy; we cannot read it.</p>
-
-<h2>Notifications</h2>
-<p>The game can remind you once a day that a daily reward is ready. These reminders are scheduled on your device; nothing is
-sent to us or to anyone else. You can turn them off in your device's notification settings.</p>
+list of support gifts already given to you; your Battle nickname, character and flag choices, your last known rank, wins and
+best score, and the characters you bought with coins, with the record of each of those purchases are kept in your own private
+iCloud storage, so they follow you to a new iPhone and come back after a reinstall. It lives in <em>your</em> iCloud account
+under Apple's privacy policy; we cannot read it.</p>
 
 <h2>Summary table</h2>
 <table>
   <tr><th>Data</th><th>Who receives it</th><th>Why</th><th>Kept for</th></tr>
-  <tr><td>Device identifier, device info, IP-based country, ad activity, app usage and performance, whether a purchase was made</td><td>Unity LevelPlay, ironSource Ads and Unity Ads (all Unity Technologies)</td><td>Showing and measuring ads, preventing fraud</td><td>Under Unity's policy</td></tr>
-  <tr><td>Gameplay events, install identifier, device info</td><td>Unity Analytics (you can switch it off)</td><td>Improving the game</td><td>Under Unity's policy</td></tr>
-  <tr><td>Purchase confirmation</td><td>Apple / Google, then the app on your device (Unity sees only that a purchase was made)</td><td>Delivering what you bought</td><td>On your device</td></tr>
-  <tr><td>Progress, coins, settings, age, terms acceptance</td><td>Your device (and your own iCloud on iPhone)</td><td>Playing the game</td><td>Until you delete them</td></tr>
-  <tr><td>Scrambled player ID, support code, platform, app version, check-in times, terms acceptance, support gifts with reason and order number</td><td>Our support service (Fly.io, Singapore; encrypted backups with Cloudflare)</td><td>Giving back lost purchases, exactly once</td><td>Until you delete your account (encrypted backups up to about 30 days longer)</td></tr>
-  <tr><td>Scrambled Apple or Play Games account ID and email (13+, only if you sign in)</td><td>Our support service (Fly.io, Singapore; encrypted backups with Cloudflare)</td><td>Finding your purchases when you write to us</td><td>Until you delete your account or unlink it (encrypted backups up to about 30 days longer)</td></tr>
+  <tr><td>Device identifier (on iPhone, also the advertising identifier if you allow tracking), device info, IP-based country, ad activity, app usage and performance, whether a purchase was made</td><td>Unity LevelPlay, ironSource Ads and Unity Ads (Unity Technologies); players 13 or older</td><td>Showing and measuring ads, preventing fraud</td><td>Under Unity's policy</td></tr>
+  <tr><td>Device identifier (IDFV on iPhone, and IDFA if you allow tracking; advertising ID on Android), install and open times, install referrer, device info, IP-based location, whether the first 4 levels, the first world and a first online Battle were finished</td><td>AppsFlyer (players 13 or older, outside the EEA, the UK and Switzerland); it may send the install to Meta, which can say whether its ad brought it</td><td>Measuring our own ads</td><td>Up to 24 months</td></tr>
+  <tr><td>Purchase confirmation</td><td>Apple / Google, then the app on your device (Unity sees only that a purchase was made); for characters, also our Battle server</td><td>Delivering what you bought</td><td>On your device; characters, with your Battle profile</td></tr>
+  <tr><td>Progress, coins, settings, age group, terms acceptance</td><td>Your device (and your own iCloud on iPhone)</td><td>Playing the game</td><td>Until you delete them</td></tr>
+  <tr><td>Scrambled player ID, support code, platform, app version, check-in times, terms acceptance, support gifts with reason and order number (players 13 or older)</td><td>Our support service (Fly.io, Singapore; encrypted backups with Cloudflare)</td><td>Giving back lost purchases, exactly once</td><td>Until you delete your account, or 12 months after the game last checked in (encrypted backups up to about 30 days longer)</td></tr>
+  <tr><td>Scrambled Apple or Play Games account ID and email (only if you sign in)</td><td>Our support service (Fly.io, Singapore; encrypted backups with Cloudflare)</td><td>Finding your purchases when you write to us</td><td>Until you delete your account or unlink it, or 12 months after the game last checked in (encrypted backups up to about 30 days longer)</td></tr>
+  <tr><td>Battle profile: Battle ID, nickname, character, flag (if shown), "13 or older", terms version accepted, rank, wins, battles, best score, last 3 results, when it was made and last connected, owned characters (with the store transaction and platform, or the coin price, of each), paying battles on the last day you earned coins, friends and friend requests (how and when each was made), blocks (when)</td><td>Our Battle server (Fly.io, Singapore)</td><td>Online play, friends, ranks, characters</td><td>Until you delete your account, or 12 months after you last played online</td></tr>
+  <tr><td>Daily records: the battles that paid you coins today, pair counts in rooms with friends, how many friend requests, reports and character buys with coins you made today</td><td>Our Battle server</td><td>Limiting coins, requests, reports and buys</td><td>Until about an hour after the UTC day ends</td></tr>
+  <tr><td>Moves of a battle</td><td>Our Battle server, in memory</td><td>Checking scores</td><td>Until 10 minutes after the battle; a sample with no ID, 14 days, if a check fails</td></tr>
+  <tr><td>Stickers and phrases</td><td>The other players in the battle, through our Battle server</td><td>Playing</td><td>Not stored</td></tr>
+  <tr><td>Reports</td><td>Our Battle server</td><td>Keeping play fair and safe</td><td>90 days (a report on hold longer, without the reporter's Battle ID)</td></tr>
+  <tr><td>Names of computer players you met</td><td>Our Battle server, when you search</td><td>Setting up Quick Battles</td><td>Not stored</td></tr>
+  <tr><td>IP address</td><td>Our support service; our host, Fly.io, receives it with each connection (our Battle server does not use or store it)</td><td>Stopping abuse</td><td>About an hour, in memory only (Fly.io: under its own policy)</td></tr>
 </table>
 
 <h2>Legal bases (EU and UK)</h2>
-<p>We use your information to provide the game you asked for (performance of a contract): your progress, purchases and the
-support service. We show contextual ads and keep the game secure on the basis of our legitimate interests in funding a free
-game and preventing fraud. Analytics runs on our legitimate interest in improving the game, and you can switch it off at any
-time. We do not use your data for personalised advertising or profiling.</p>
+<p>We use your information to provide the game you asked for (performance of a contract): your progress, purchases, the support
+service, and Battle online (your profile, ranks, friends, coins earned and the score check). We show ads, and keep the game secure
+and fair (the score check, reports, blocks and pauses), on the basis of our legitimate interests in funding a free game,
+preventing fraud and keeping play safe. We do not use your data for profiling.</p>
 
 <h2>International transfers</h2>
-<p>Our support service runs in Singapore. Its encrypted backups are stored in the Asia-Pacific region by Cloudflare, Inc., a
-US company. Unity and our other providers may process data in the United States and other countries. Where data leaves the EU or UK, these providers use the safeguards the law requires, such as the European
-Commission's standard contractual clauses.</p>
+<p>Our support service and our Battle server run in Singapore. The support service's encrypted backups are stored in the
+Asia-Pacific region by Cloudflare, Inc., a US company. Meta, which AppsFlyer may tell about an install, is based mainly in the
+United States. Unity and our other providers may process data in the United States and other countries. Where data leaves the EU
+or UK, these providers use the safeguards the law requires, such as the European Commission's standard contractual clauses.</p>
 
 <h2>How long we keep it</h2>
 <p>Data on your device stays until you delete it (below) or uninstall the app. Our support service keeps your record until you
-delete your account; it is not deleted for inactivity. Its own daily backups are kept for 14 days, our host's daily disk
-snapshots for 5 days, and the encrypted copies with Cloudflare for 30 days, so a deleted record can remain in an encrypted
-backup for up to about 30 days before it ages out; backups are only used to recover from a failure. The service's log, which holds no personal information, can be searched for 7 days.
-Advertising and analytics data are kept by Unity under its own policy.</p>
+delete your account, or until 12 months after the game last checked in, whichever comes first. Its own daily backups are kept
+for 14 days, our host's daily disk snapshots for 5 days, and the encrypted copies with Cloudflare for 30 days, so a deleted record
+can remain in an encrypted backup for up to about 30 days before it ages out; backups are only used to recover from a failure.
+The service's log, which holds no personal information, can be searched for 7 days. Our Battle server keeps your profile until
+you delete your account, or until 12 months after you last played online, whichever comes first. It keeps reports for 90 days
+(a report on hold longer, without the reporter's Battle ID), the moves of a battle only until 10 minutes after it ends (a sample
+with no ID for 14 days if a score check fails), and the day's records of paying battles, pairs, friend requests, reports and
+character buys until about an hour after the UTC day ends (your profile keeps only the number of paying battles on the last day
+you earned coins). Our host keeps copies of its disk for a short time, to recover from a failure. AppsFlyer keeps what it receives for up to 24 months. Advertising data are kept by Unity under its own policy.</p>
 
 <h2 id="delete-data">Delete your account and data</h2>
 <ol>
   <li><strong>Everything at once:</strong> open <strong>Settings &rarr; Delete Account</strong> in the game and tap it twice. It erases
       your progress, coins and boosters on the device, replaces your iCloud copy, unlinks Sign in with Apple, and deletes your
-      record on our support service (if you are offline, as soon as you are back online). On the support service, the scrambled
+      record on our support service (if you are offline, as soon as you are back online). It also deletes your Battle profile on
+      our Battle server: your nickname, character, flag, rank, results, friends, invites, the blocks you made and the characters
+      recorded on it. Characters you bought from the store come back with Restore Purchases. Reports other players made about you
+      are kept for 90 days (longer if we put one on hold; see <a href="#reporting">Reporting and blocking</a>), blocks other players
+      made of you stay on their profiles until they unblock you or their profile is deleted, and copies of the Battle server's
+      disk can hold the profile for a short time, until they age out. It stops AppsFlyer on this device until the game is set up again by a player
+      13 or older, but does not reach what AppsFlyer already received (see below). On the support service, the scrambled
       player ID, your support code, sign-in links and terms acceptance are erased, any gift still waiting is cancelled, and reasons
       and order numbers are wiped. What remains is an empty record that only says a record was deleted and when, and for each
       gift the item, amount and dates, which no longer point to you, kept so our records add up. After that the game gives you
@@ -182,24 +335,43 @@ Advertising and analytics data are kept by Unity under its own policy.</p>
   <li><strong>Start the game over only:</strong> <strong>Settings &rarr; Reset Progress</strong> erases your progress, coins (including
       coins you bought or that support sent you) and boosters. It keeps your account and Remove Ads, and gifts you already
       received are not sent again; write to us with your code if you need coins back.</li>
-  <li><strong>Usage statistics:</strong> turn off <strong>Settings &rarr; Share Usage Data</strong>. This stops collection and asks
-      Unity to delete what was already collected.</li>
   <li><strong>Advertising data</strong> held by the ad network: on Android, reset or delete your advertising ID (Settings &rarr;
       Privacy &rarr; Ads), or e-mail us and we will pass a deletion request to Unity.</li>
+  <li><strong>Measuring our own ads (AppsFlyer):</strong> e-mail us and we will ask AppsFlyer to delete the data it holds for your
+      device. On Android, include your advertising ID (see <a href="#appsflyer">Measuring our own ads</a>).</li>
   <li><strong>Without the app</strong> (for example after uninstalling): e-mail
       <a href="mailto:youtubeabdulla@gmail.com">youtubeabdulla@gmail.com</a> with the subject "Delete my data" and, if you can, the
-      code from the bottom of Settings. We reply within 30 days. On iPhone you can also remove the game's iCloud data in Settings
-      &rarr; your name &rarr; iCloud. Purchase records are kept by Apple or Google, not by us.</li>
+      code from the bottom of Settings and the friend code from your Battle profile. We reply within 30 days. On iPhone you can
+      also remove the game's iCloud data in Settings &rarr; your name &rarr; iCloud. Purchase records are kept by Apple or Google,
+      not by us.</li>
 </ol>
 
-<h2>Children</h2>
-<p>Bonbon Blast is made for all ages. Because children may play, the game asks every player's age and treats anyone under 13 as a
-child for advertising, as described above. For a child, the only things that leave the device for us are the random player ID,
-the platform and app version, and the time the terms were accepted, sent to our support service and used for nothing except
-giving back a lost purchase. A child is never offered a sign-in and no account is linked for them. We do not collect a child's
-name, email, age, location or contact details. A parent can delete everything with <strong>Settings &rarr; Delete Account</strong>,
-or e-mail us and we will delete it. Players under 18 need a parent's or guardian's permission to play and to buy anything;
-parents can control purchases with the device's parental controls (Screen Time on iPhone, purchase authentication on Google Play).</p>
+<h2 id="children">Children</h2>
+<p>Bonbon Blast is for players aged 13 and older and is not directed at children under 13. From version 1.1.0, the game asks
+each new player's date of birth once (a player who gave their age in version 1.0.0 or 1.0.1 is not asked again), works out on the device which age group they are in, and does not keep the date. If a player
+is under 13, the game works offline only: the levels, Time Rush, Star Race and daily rewards and boosters paid with game coins.
+There is no online play, no purchases, no ads, no sign-in and no usage statistics: the ad, analytics, purchase and online services
+are never started, and nothing about that player is sent to us or to any partner. The only exception is a deletion: on a device
+that had version 1.0.1 or earlier, or where an earlier player deleted their account, the game asks our support service once to
+delete that earlier record and, if an earlier player's Battle profile is still waiting to be deleted, asks our Battle server once
+to delete it, and sends nothing else. The device keeps the player's progress, a random player ID that is never sent, and the fact
+that the player is under 13 with the month they turn 13. On iPhone, the progress and the ID are also in the player's own iCloud,
+which we cannot read, and the under-13 setting is in that iPhone's Keychain; on Android, the device backup can copy them to the
+player's Google account. <strong>Settings &rarr; Delete Account</strong> erases the progress and the game's iCloud copy; the
+under-13 setting stays. If a child e-mails us, we use the message only to reply and then delete it. A parent can e-mail
+<a href="mailto:youtubeabdulla@gmail.com">youtubeabdulla@gmail.com</a> and we will delete anything we hold. Players under 18 need
+a parent's or guardian's permission to play and to buy anything. Parents can control purchases with the device's parental
+controls (Screen Time on iPhone, purchase authentication on Google Play).</p>
+
+<h2 id="earlier-versions">Earlier versions</h2>
+<p>Versions 1.0.0 and 1.0.1 ask a player's age as a number and keep it on the device. When such a device updates to version
+1.1.0 or later, the player is not asked again: the game keeps only the age group that matches that age. On iPhone they show players who entered an
+age under 13 ads marked as directed to a child; on Android they show them no ads. Like every player of those versions, they are
+registered with our support service (random player ID, platform, app version and terms acceptance). The record is used only to
+give back a lost purchase, never to contact the player. When such a device updates, the game asks our support service once to
+delete the record of a player who entered an age under 13, and then sends nothing more. Every support record is deleted 12 months
+after the game last checked in. If a parent approved a purchase for such a player after the update, Apple or Google can refund
+it. Those versions have no Battle and do not include AppsFlyer.</p>
 
 <h2>Your rights</h2>
 <p>Wherever you live, you can ask us what we hold about you, ask us to correct or delete it, ask for a copy, or object to its
@@ -208,16 +380,15 @@ use, by e-mail. We reply within 30 days and do not charge for it.</p>
   <li><strong>EU and UK (GDPR):</strong> you have the rights of access, rectification, erasure, restriction, portability and
       objection, and you may complain to your local data protection authority.</li>
   <li><strong>US states (including California, Virginia, Colorado, Connecticut, Utah and Texas):</strong> you have the right to
-      know, access, correct and delete your personal information. We do not sell or share personal information for
-      cross-context behavioural advertising, and we do not use sensitive personal information. We will not treat you differently
-      for using your rights.</li>
+      know, access, correct and delete your personal information. We do not sell personal information, and we do not use
+      sensitive personal information. We will not treat you differently for using your rights.</li>
 </ul>
 
 <h2>Security</h2>
-<p>The app talks to our support service only over encrypted connections (HTTPS), and its disk is encrypted. The service stores
-identifiers only in scrambled form. Its admin console can be used only by us and the support staff we authorise, each signing
-in with their own Google account, and every action, including any export of the data, is recorded. No system is perfectly
-secure, but we keep what we hold to the minimum the game needs.</p>
+<p>The app talks to our support service and our Battle server only over encrypted connections, and their disks are encrypted.
+Our support service stores identifiers only in scrambled form. Its admin console can be used only by us and the support staff
+we authorise, each signing in with their own Google account, and every action, including any export of the data, is recorded.
+Only we can reach our Battle server's data, on the server itself. No system is perfectly secure, but we keep what we hold to the minimum the game needs.</p>
 
 <h2>Changes</h2>
 <p>When this policy changes we update this page and the date at the top. If a change matters for how your data is used, the game
